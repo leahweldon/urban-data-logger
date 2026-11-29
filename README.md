@@ -10,7 +10,7 @@
 
 **[Open the live demo →](https://leahweldon.github.io/urban-data-logger/)** It runs entirely in your browser, with three simulated journeys around Dublin already loaded and analysed.
 
-![Three demo journeys in Dublin and their speed profiles](docs/assets/demo-journeys.png)
+[![The dashboard in the live demo: a drive, a cycle and a walk, with route risk maps, insights, speed charts and detected events](docs/assets/dashboard.gif)](https://leahweldon.github.io/urban-data-logger/)
 
 I built Urban Data Logger over a semester for **CS7NS4 Urban Computing** at Trinity College Dublin. It grew in three stages: a phone sensor logger, then cloud storage with weather data, and finally an analysis engine and dashboard.
 
@@ -64,6 +64,8 @@ On start-up, [`src/demo/journeys.ts`](src/demo/journeys.ts) simulates three jour
 - a walk along the Liffey quays;
 - a cycle through the Phoenix Park;
 - a drive across the north city.
+
+![Three demo journeys in Dublin and their speed profiles](docs/assets/demo-journeys.png)
 
 Each journey follows a real street route. A simple motion model accelerates, stops at junctions and brakes hard at chosen points, with seeded sensor noise, so every build produces the same data. On a phone, you can also record your own journey in the demo. It stays in the browser tab and disappears when you close it.
 
